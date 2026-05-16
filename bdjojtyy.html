@@ -1,0 +1,117 @@
+
+
+
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Happy Birthday!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .container {
+            text-align: center;
+            margin-top: 50px;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 600px;
+            width: 90%;
+            z-index: 10;
+        }
+        h1 {
+            color: #ff4757;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+        p {
+            color: #57606f;
+            font-size: 1.2rem;
+        }
+        .photo-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .photo-box {
+            width: 150px;
+            height: 150px;
+            border-radius: 15px;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        .photo-box:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .wishes {
+            background: #ff4757;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        /* تأثير البلونات */
+        .balloon {
+            position: absolute;
+            width: 50px;
+            height: 65px;
+            background: #3742fa;
+            border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+            bottom: -100px;
+            animation: float 8s infinite ease-in-out;
+            opacity: 0.7;
+        }
+        @keyframes float {
+            0% { bottom: -100px; transform: translateX(0); }
+            50% { transform: translateX(50px); }
+            100% { bottom: 110vh; transform: translateX(-50px); }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- بلونات في الخلفية -->
+    <div class="balloon" style="left: 10%; background: #ff4757; animation-delay: 0s;"></div>
+    <div class="balloon" style="left: 30%; background: #ffa502; animation-delay: 2s; animation-duration: 6s;"></div>
+    <div class="balloon" style="left: 70%; background: #2ed573; animation-delay: 1s; animation-duration: 9s;"></div>
+    <div class="balloon" style="left: 85%; background: #1e90ff; animation-delay: 3s;"></div>
+
+    <div class="container">
+        <h1>Happy Birthday ya MOZTYY!</h1>
+        <p>Sweet 18 MY GIRL</p>
+        
+        <div class="photo-gallery">
+            <!-- حط أسماء الصور بتاعتك مكان "photo1.jpg" وهكذا -->
+            <img class="photo-box" src="c:\Users\Admin\Downloads\photo.jpg">
+            <img class="photo-box" src="c:\Users\Admin\Downloads\WhatsApp Image 2026-05-16 at 6.24.58 AM.jpg">
+            <img class="photo-box" src="c:\Users\Admin\Downloads\photo2.jpg">
+        </div>
+
+        <div class="wishes">
+           I hope this year is good to you, that I get to see you become the successful person ever, and that you always happy with the people you love. I hope you achieve everything you dream of, and honestly, I love you so much.🎂✨
+
+        </div>
+    </div>
+
+</body>
+</html>
